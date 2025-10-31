@@ -1,0 +1,85 @@
+body {
+    /* Fondo suave para transmitir calma */
+    background-color: #f7f5f2; 
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alineación superior para móviles */
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px; /* Ancho máximo ideal para móvil */
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.bio {
+    color: #444;
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+/* Estilo para todos los botones */
+.btn {
+    display: block;
+    width: 90%; /* Ocupa casi todo el ancho para ser fácil de pulsar */
+    margin: 15px auto;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 8px; /* Bordes suaves */
+    transition: background-color 0.3s ease;
+    border: 2px solid #3d5a80; /* Borde sutil para darle presencia */
+    color: #3d5a80; /* Texto oscuro, profesional */
+    background-color: transparent;
+}
+
+/* Estilo para el botón de máxima conversión */
+.primary-btn {
+    background-color: #3d5a80; /* Fondo más oscuro para destacar */
+    color: #fff; /* Texto blanco en el botón principal */
+    border-color: #3d5a80; 
+    transform: scale(1.02); /* Un toque para que se note que es el más importante */
+}
+
+.primary-btn:hover {
+    background-color: #5879a6; /* Cambio de color al pasar el mouse/tocar */
+}
+
+.btn:hover:not(.primary-btn) {
+    background-color: #ececec;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #888;
+}
+.profile-img {
+    width: 150px; /* Tamaño de la imagen */
+    height: 150px; /* Asegura que sea un círculo si le damos border-radius 50% */
+    border-radius: 50%; /* Esto la hará circular */
+    object-fit: cover; /* Asegura que la imagen no se distorsione */
+    margin: 25px auto 30px auto; /* Espacio arriba, abajo y centrado */
+    border: 4px solid #3d5a80; /* Un borde sutil que combine con los botones */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Una pequeña sombra para que resalte */
+}
